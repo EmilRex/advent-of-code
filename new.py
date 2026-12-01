@@ -24,7 +24,7 @@ def bootstrap(name: str, year: int = datetime.now().year):
     (path / "example.txt").touch()
     (path / "input.txt").touch()
 
-    subprocess.run(["cursor", str(path / "code.py")])
+    subprocess.run(["code", str(path / "code.py")])
 
     typer.echo("Done\n")
 
