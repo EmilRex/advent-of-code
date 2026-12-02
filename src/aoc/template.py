@@ -1,15 +1,13 @@
+from pathlib import Path
+
 import typer
 
 
-def main(path: str):
-    total = 0
+def main(path: str = Path(__file__).parent / "example.txt"):
 
     with open(path, "r") as fh:
         for idx, line in enumerate(fh):
             line = line.strip()
-
-            # Code goes here
-            print(f"[{idx}] '{line}' - total: {total}")
 
 
 if __name__ == "__main__":
